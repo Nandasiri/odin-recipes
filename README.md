@@ -1,3 +1,3 @@
 recipe website
 
-will be using basic HHTML knowladge
+will be using basic HTML knowladge
